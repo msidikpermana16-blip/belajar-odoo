@@ -1,4 +1,3 @@
-# belajar-odoo
 # Belajar Odoo
 
 Latihan pengembangan modul Odoo 19 dengan studi kasus perusahaan ritel multi-toko.
